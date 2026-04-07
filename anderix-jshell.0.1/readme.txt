@@ -1,0 +1,1 @@
+To use these batch files you need to have the %anderix% environment variable set to the folder containing anderix-jshell.0.1.jar
